@@ -1,0 +1,11 @@
+injection_detection:
+  threshold: 0.5          # score >= this → suspicious
+  block_threshold: 0.75   # score >= this → block
+
+presidio:
+  confidence_threshold: 0.6
+  spacy_model: en_core_web_sm   # change to lg if you downloaded it
+
+policy:
+  on_pii_detected: mask         # allow | mask | block
+  on_injection_detected: block
