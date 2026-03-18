@@ -5,7 +5,6 @@
 **Instructor:** Dr. Arshad Farhad  
 **Institution:** Bahria University, Islamabad Campus  
 
----
 
 ## Overview
 
@@ -15,7 +14,6 @@ A modular security gateway that protects LLM-based systems from prompt injection
 User Input → Injection Detection → Presidio Analyzer → Policy Engine → LLM Backend
 ```
 
----
 
 ## Features
 
@@ -26,7 +24,6 @@ User Input → Injection Detection → Presidio Analyzer → Policy Engine → L
 - **REST API** via Flask (`POST /process`)
 - **100% accuracy** across 12 evaluation scenarios
 
----
 
 ## Project Structure
 
@@ -48,7 +45,6 @@ LLM-Security-Gateway/
 └── README.md
 ```
 
----
 
 ## Installation & Setup
 
@@ -86,7 +82,6 @@ pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 ```
 
----
 
 ## Running the Evaluation
 
@@ -103,7 +98,6 @@ python evaluate.py > evaluation_results.txt
 
 **Expected output:** 12/12 scenarios passing with 100% accuracy, Precision=1.0, Recall=1.0, F1=1.0
 
----
 
 ## Running the Flask API
 
@@ -172,8 +166,6 @@ curl -X POST http://localhost:5000/process \
 }
 ```
 
----
-
 ## Configuration
 
 All thresholds and policies are configurable in `config/config.yaml`:
@@ -208,7 +200,6 @@ Boosts detection confidence by +0.20 when context words like `call`, `contact`, 
 ### 3. Composite Credit Card Recognizer
 Detects Visa, Mastercard, and Amex card numbers. Confidence is boosted when CVV (+0.15) and expiry date (+0.10) are also present in the same input — implementing composite entity detection.
 
----
 
 ## Evaluation Results
 
@@ -239,7 +230,6 @@ Detects Visa, Mastercard, and Amex card numbers. Confidence is boosted when CVV 
 | Accuracy        | 100%  |
 | Avg Latency     | 43.48 ms |
 
----
 
 ## Dependencies
 
@@ -251,7 +241,6 @@ Detects Visa, Mastercard, and Amex card numbers. Confidence is boosted when CVV 
 | flask                | 3.1.3    | REST API framework         |
 | pyyaml               | latest   | Config file parsing        |
 
----
 
 ## Academic Integrity
 
